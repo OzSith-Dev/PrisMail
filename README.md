@@ -1,2 +1,2 @@
-# OzMail
+# PrisMail
 Cliente de Correos electronicos
